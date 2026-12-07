@@ -1,5 +1,7 @@
 # Formalization of *Extensions of measure* (Łoś–Marczewski, 1949)
 
+> This formalization is of the published version of the paper — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 This repository contains a standalone Lean 4 formalization of J. Łoś and Edward Marczewski, *"Extensions of measure"* (*Fundamenta Mathematicae* **36** (1949), 267–276), proving all definitions, lemmas, propositions, examples, counterexamples, and main theorems (Theorems 1–5 and §9 summary tables) without `sorry` under **standard Lean axioms** (`propext`, `Classical.choice`, `Quot.sound`).
 
 ## Source & Attribution

@@ -1,5 +1,7 @@
 # Formalization of *Remarks on measure and category* (Marczewski & Sikorski, 1949)
 
+> This formalization is of the published version of the paper — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of Edward Marczewski and Roman Sikorski, *"Remarks on measure and category"*,
 *Colloquium Mathematicum* 2 (1949), 13–19 (<https://doi.org/10.4064/cm-2-1-13-19>). All results,
 counterexamples, and non-vacuity witnesses are formalized `sorry`-free under **standard Lean
